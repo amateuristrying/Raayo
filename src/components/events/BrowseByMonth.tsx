@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";
@@ -27,7 +28,7 @@ const MonthCard = memo(function MonthCard({ month }: { month: MonthCardData }) {
       </span>
       {month.icons.length > 0 && (
         <span className="mt-auto text-[11px] tracking-tight" aria-hidden>
-          {month.icons.join(" ")}
+          {month.icons.map((icon, i) => <Glyph key={i} name={icon} />)}
         </span>
       )}
     </button>

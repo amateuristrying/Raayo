@@ -7,6 +7,9 @@ import { ToastHost } from "@/components/common/ToastHost";
 import { startMarketSimulation } from "@/engine/markets";
 import { Navbar } from "./Navbar";
 import { Sidebar } from "./Sidebar";
+import { demoMode } from "@/lib/catalog";
+import { SignInDialog } from "@/components/account/AccountUi";
+import { useAccountSync } from "@/lib/account";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -19,9 +22,12 @@ function ScrollToTop() {
 /** App chrome: navbar + sidebar around the routed page. */
 export function AppLayout() {
   const rootRef = useRef<HTMLDivElement>(null);
+  useAccountSync();
 
   // Client-side liveness: probabilities drift subtly while the app is open.
-  useEffect(() => startMarketSimulation(), []);
+  useEffect(() => {
+    if (demoMode) return startMarketSimulation();
+  }, []);
 
   useLayoutEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -67,12 +73,22 @@ export function AppLayout() {
       <div className="flex items-start">
         <Sidebar />
         <div className="app-content min-w-0 flex-1">
-          <div className="demo-notice border-b border-slate-200 bg-white px-6 py-2 text-xs text-slate-500">Preview data · Simulated probabilities · Virtual points only</div>
+          {demoMode && (
+            <div className="demo-notice border-b border-slate-200 bg-white px-6 py-2 text-xs text-slate-500">
+              Preview data · Simulated probabilities · Virtual points only
+            </div>
+          )}
           <Outlet />
         </div>
       </div>
-      <PredictionModal />
-      <CreateMarketModal />
+      {demoMode ? (
+        <>
+          <PredictionModal />
+          <CreateMarketModal />
+        </>
+      ) : (
+        <SignInDialog />
+      )}
       <ToastHost />
     </div>
   );

@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/cn";
@@ -24,7 +25,7 @@ export const CategoryCard = memo(function CategoryCard({
       >
         <div className="absolute -top-8 -right-6 size-20 rounded-full bg-white/10" />
         <span className="relative text-4xl drop-shadow-sm" aria-hidden>
-          {category.emoji}
+          <Glyph name={category.glyph} />
         </span>
       </div>
       <div className="p-3.5">

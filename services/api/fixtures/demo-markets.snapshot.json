@@ -1,0 +1,950 @@
+[
+  {
+    "id": "hero-india-vs-australia",
+    "title": "Will India win today's ODI vs Australia?",
+    "sourcePath": "home.json#hero",
+    "source": {
+      "headline": "Will India win today's ODI vs Australia?",
+      "eyebrow": "India's Pulse",
+      "category": "Cricket",
+      "closesIn": "6h 42m",
+      "probability": 74,
+      "outcome": "YES",
+      "delta": {
+        "direction": "up",
+        "value": 8
+      },
+      "deltaWindow": "24h",
+      "traders": 8421,
+      "volume": "₹24.8L",
+      "liquidity": "High",
+      "whyItMoved": "Rain forecast reduced, India won the toss and chose to bat first.",
+      "series": [
+        {
+          "hour": 0,
+          "value": 26
+        },
+        {
+          "hour": 1,
+          "value": 30
+        },
+        {
+          "hour": 2,
+          "value": 28
+        },
+        {
+          "hour": 3,
+          "value": 33
+        },
+        {
+          "hour": 4,
+          "value": 31
+        },
+        {
+          "hour": 5,
+          "value": 36
+        },
+        {
+          "hour": 6,
+          "value": 40
+        },
+        {
+          "hour": 7,
+          "value": 37
+        },
+        {
+          "hour": 8,
+          "value": 44
+        },
+        {
+          "hour": 9,
+          "value": 47
+        },
+        {
+          "hour": 10,
+          "value": 43
+        },
+        {
+          "hour": 11,
+          "value": 50
+        },
+        {
+          "hour": 12,
+          "value": 54
+        },
+        {
+          "hour": 13,
+          "value": 51
+        },
+        {
+          "hour": 14,
+          "value": 58
+        },
+        {
+          "hour": 15,
+          "value": 62
+        },
+        {
+          "hour": 16,
+          "value": 59
+        },
+        {
+          "hour": 17,
+          "value": 65
+        },
+        {
+          "hour": 18,
+          "value": 69
+        },
+        {
+          "hour": 19,
+          "value": 66
+        },
+        {
+          "hour": 20,
+          "value": 71
+        },
+        {
+          "hour": 21,
+          "value": 68
+        },
+        {
+          "hour": 22,
+          "value": 72
+        },
+        {
+          "hour": 23,
+          "value": 70
+        },
+        {
+          "hour": 24,
+          "value": 74
+        }
+      ]
+    }
+  },
+  {
+    "id": "rbi-repo-rate-june",
+    "title": "Will RBI cut repo rate in June 2024?",
+    "sourcePath": "markets.json#rbi-repo-rate-june",
+    "source": {
+      "id": "rbi-repo-rate-june",
+      "title": "Will RBI cut repo rate in June 2024?",
+      "status": {
+        "label": "Breaking",
+        "tone": "breaking"
+      },
+      "icon": "chart",
+      "category": "Finance",
+      "closes": "Closes 10 Jun",
+      "probability": 27,
+      "delta": {
+        "direction": "up",
+        "value": 11
+      },
+      "sparkline": [
+        12,
+        14,
+        13,
+        16,
+        15,
+        18,
+        17,
+        21,
+        20,
+        24,
+        23,
+        27
+      ],
+      "volume": "₹18.2L",
+      "traders": "3.1K"
+    }
+  },
+  {
+    "id": "kalki-1000-cr",
+    "title": "Will \"Kalki 2898 AD\" cross ₹1000 cr worldwide?",
+    "sourcePath": "markets.json#kalki-1000-cr",
+    "source": {
+      "id": "kalki-1000-cr",
+      "title": "Will \"Kalki 2898 AD\" cross ₹1000 cr worldwide?",
+      "status": {
+        "label": "Rapid Rise",
+        "tone": "rising"
+      },
+      "icon": "flame",
+      "category": "Bollywood",
+      "closes": "Closes 30 Jun",
+      "probability": 53,
+      "delta": {
+        "direction": "up",
+        "value": 15
+      },
+      "sparkline": [
+        30,
+        33,
+        32,
+        36,
+        35,
+        39,
+        41,
+        40,
+        45,
+        47,
+        50,
+        53
+      ],
+      "volume": "₹9.4L",
+      "traders": "2.6K"
+    }
+  },
+  {
+    "id": "sensex-80k",
+    "title": "Will Sensex close above 80,000 this week?",
+    "sourcePath": "markets.json#sensex-80k",
+    "source": {
+      "id": "sensex-80k",
+      "title": "Will Sensex close above 80,000 this week?",
+      "status": {
+        "label": "Ending Soon",
+        "tone": "ending"
+      },
+      "icon": "hourglass",
+      "category": "Finance",
+      "closes": "Closes in 2h 15m",
+      "probability": 61,
+      "delta": {
+        "direction": "down",
+        "value": 3
+      },
+      "sparkline": [
+        72,
+        70,
+        71,
+        68,
+        69,
+        66,
+        67,
+        64,
+        65,
+        62,
+        63,
+        61
+      ],
+      "volume": "₹6.7L",
+      "traders": "1.8K"
+    }
+  },
+  {
+    "id": "ind-vs-aus-odi--india-to-win-the-match",
+    "title": "India to win the match?",
+    "sourcePath": "events.json#ind-vs-aus-odi",
+    "source": {
+      "event": {
+        "id": "ind-vs-aus-odi",
+        "title": "India vs Australia ODI",
+        "markets": [
+          {
+            "title": "India to win the match?",
+            "probability": 74,
+            "delta": {
+              "direction": "up",
+              "value": 8
+            }
+          },
+          {
+            "title": "Virat Kohli to score 100+ runs?",
+            "probability": 41,
+            "delta": {
+              "direction": "up",
+              "value": 12
+            }
+          },
+          {
+            "title": "Rohit Sharma highest run scorer?",
+            "probability": 29,
+            "delta": {
+              "direction": "down",
+              "value": 6
+            }
+          }
+        ],
+        "glyph": "cricket",
+        "theme": "cricket",
+        "activeMarkets": 6
+      },
+      "market": {
+        "title": "India to win the match?",
+        "probability": 74,
+        "delta": {
+          "direction": "up",
+          "value": 8
+        }
+      }
+    }
+  },
+  {
+    "id": "ind-vs-aus-odi--virat-kohli-to-score-100-runs",
+    "title": "Virat Kohli to score 100+ runs?",
+    "sourcePath": "events.json#ind-vs-aus-odi",
+    "source": {
+      "event": {
+        "id": "ind-vs-aus-odi",
+        "title": "India vs Australia ODI",
+        "markets": [
+          {
+            "title": "India to win the match?",
+            "probability": 74,
+            "delta": {
+              "direction": "up",
+              "value": 8
+            }
+          },
+          {
+            "title": "Virat Kohli to score 100+ runs?",
+            "probability": 41,
+            "delta": {
+              "direction": "up",
+              "value": 12
+            }
+          },
+          {
+            "title": "Rohit Sharma highest run scorer?",
+            "probability": 29,
+            "delta": {
+              "direction": "down",
+              "value": 6
+            }
+          }
+        ],
+        "glyph": "cricket",
+        "theme": "cricket",
+        "activeMarkets": 6
+      },
+      "market": {
+        "title": "Virat Kohli to score 100+ runs?",
+        "probability": 41,
+        "delta": {
+          "direction": "up",
+          "value": 12
+        }
+      }
+    }
+  },
+  {
+    "id": "ind-vs-aus-odi--rohit-sharma-highest-run-scorer",
+    "title": "Rohit Sharma highest run scorer?",
+    "sourcePath": "events.json#ind-vs-aus-odi",
+    "source": {
+      "event": {
+        "id": "ind-vs-aus-odi",
+        "title": "India vs Australia ODI",
+        "markets": [
+          {
+            "title": "India to win the match?",
+            "probability": 74,
+            "delta": {
+              "direction": "up",
+              "value": 8
+            }
+          },
+          {
+            "title": "Virat Kohli to score 100+ runs?",
+            "probability": 41,
+            "delta": {
+              "direction": "up",
+              "value": 12
+            }
+          },
+          {
+            "title": "Rohit Sharma highest run scorer?",
+            "probability": 29,
+            "delta": {
+              "direction": "down",
+              "value": 6
+            }
+          }
+        ],
+        "glyph": "cricket",
+        "theme": "cricket",
+        "activeMarkets": 6
+      },
+      "market": {
+        "title": "Rohit Sharma highest run scorer?",
+        "probability": 29,
+        "delta": {
+          "direction": "down",
+          "value": 6
+        }
+      }
+    }
+  },
+  {
+    "id": "lok-sabha-2024--nda-to-get-majority",
+    "title": "NDA to get majority?",
+    "sourcePath": "events.json#lok-sabha-2024",
+    "source": {
+      "event": {
+        "id": "lok-sabha-2024",
+        "title": "2024 Lok Sabha Elections",
+        "markets": [
+          {
+            "title": "NDA to get majority?",
+            "probability": 68,
+            "delta": {
+              "direction": "up",
+              "value": 5
+            }
+          },
+          {
+            "title": "Congress vote share above 25%?",
+            "probability": 37,
+            "delta": {
+              "direction": "down",
+              "value": 3
+            }
+          },
+          {
+            "title": "Voter turnout above 70%?",
+            "probability": 61,
+            "delta": {
+              "direction": "up",
+              "value": 7
+            }
+          }
+        ],
+        "glyph": "election",
+        "theme": "elections",
+        "activeMarkets": 12
+      },
+      "market": {
+        "title": "NDA to get majority?",
+        "probability": 68,
+        "delta": {
+          "direction": "up",
+          "value": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "lok-sabha-2024--congress-vote-share-above-25",
+    "title": "Congress vote share above 25%?",
+    "sourcePath": "events.json#lok-sabha-2024",
+    "source": {
+      "event": {
+        "id": "lok-sabha-2024",
+        "title": "2024 Lok Sabha Elections",
+        "markets": [
+          {
+            "title": "NDA to get majority?",
+            "probability": 68,
+            "delta": {
+              "direction": "up",
+              "value": 5
+            }
+          },
+          {
+            "title": "Congress vote share above 25%?",
+            "probability": 37,
+            "delta": {
+              "direction": "down",
+              "value": 3
+            }
+          },
+          {
+            "title": "Voter turnout above 70%?",
+            "probability": 61,
+            "delta": {
+              "direction": "up",
+              "value": 7
+            }
+          }
+        ],
+        "glyph": "election",
+        "theme": "elections",
+        "activeMarkets": 12
+      },
+      "market": {
+        "title": "Congress vote share above 25%?",
+        "probability": 37,
+        "delta": {
+          "direction": "down",
+          "value": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "lok-sabha-2024--voter-turnout-above-70",
+    "title": "Voter turnout above 70%?",
+    "sourcePath": "events.json#lok-sabha-2024",
+    "source": {
+      "event": {
+        "id": "lok-sabha-2024",
+        "title": "2024 Lok Sabha Elections",
+        "markets": [
+          {
+            "title": "NDA to get majority?",
+            "probability": 68,
+            "delta": {
+              "direction": "up",
+              "value": 5
+            }
+          },
+          {
+            "title": "Congress vote share above 25%?",
+            "probability": 37,
+            "delta": {
+              "direction": "down",
+              "value": 3
+            }
+          },
+          {
+            "title": "Voter turnout above 70%?",
+            "probability": 61,
+            "delta": {
+              "direction": "up",
+              "value": 7
+            }
+          }
+        ],
+        "glyph": "election",
+        "theme": "elections",
+        "activeMarkets": 12
+      },
+      "market": {
+        "title": "Voter turnout above 70%?",
+        "probability": 61,
+        "delta": {
+          "direction": "up",
+          "value": 7
+        }
+      }
+    }
+  },
+  {
+    "id": "bollywood--kalki-2898-ad-crosses-1000-cr",
+    "title": "Kalki 2898 AD crosses ₹1000 cr?",
+    "sourcePath": "events.json#bollywood",
+    "source": {
+      "event": {
+        "id": "bollywood",
+        "title": "Bollywood",
+        "markets": [
+          {
+            "title": "Kalki 2898 AD crosses ₹1000 cr?",
+            "probability": 53,
+            "delta": {
+              "direction": "up",
+              "value": 15
+            }
+          },
+          {
+            "title": "War 2 opening day above ₹50 cr?",
+            "probability": 42,
+            "delta": {
+              "direction": "up",
+              "value": 6
+            }
+          },
+          {
+            "title": "Animal Park release in 2024?",
+            "probability": 36,
+            "delta": {
+              "direction": "down",
+              "value": 4
+            }
+          }
+        ],
+        "glyph": "film",
+        "theme": "bollywood",
+        "activeMarkets": 8
+      },
+      "market": {
+        "title": "Kalki 2898 AD crosses ₹1000 cr?",
+        "probability": 53,
+        "delta": {
+          "direction": "up",
+          "value": 15
+        }
+      }
+    }
+  },
+  {
+    "id": "bollywood--war-2-opening-day-above-50-cr",
+    "title": "War 2 opening day above ₹50 cr?",
+    "sourcePath": "events.json#bollywood",
+    "source": {
+      "event": {
+        "id": "bollywood",
+        "title": "Bollywood",
+        "markets": [
+          {
+            "title": "Kalki 2898 AD crosses ₹1000 cr?",
+            "probability": 53,
+            "delta": {
+              "direction": "up",
+              "value": 15
+            }
+          },
+          {
+            "title": "War 2 opening day above ₹50 cr?",
+            "probability": 42,
+            "delta": {
+              "direction": "up",
+              "value": 6
+            }
+          },
+          {
+            "title": "Animal Park release in 2024?",
+            "probability": 36,
+            "delta": {
+              "direction": "down",
+              "value": 4
+            }
+          }
+        ],
+        "glyph": "film",
+        "theme": "bollywood",
+        "activeMarkets": 8
+      },
+      "market": {
+        "title": "War 2 opening day above ₹50 cr?",
+        "probability": 42,
+        "delta": {
+          "direction": "up",
+          "value": 6
+        }
+      }
+    }
+  },
+  {
+    "id": "bollywood--animal-park-release-in-2024",
+    "title": "Animal Park release in 2024?",
+    "sourcePath": "events.json#bollywood",
+    "source": {
+      "event": {
+        "id": "bollywood",
+        "title": "Bollywood",
+        "markets": [
+          {
+            "title": "Kalki 2898 AD crosses ₹1000 cr?",
+            "probability": 53,
+            "delta": {
+              "direction": "up",
+              "value": 15
+            }
+          },
+          {
+            "title": "War 2 opening day above ₹50 cr?",
+            "probability": 42,
+            "delta": {
+              "direction": "up",
+              "value": 6
+            }
+          },
+          {
+            "title": "Animal Park release in 2024?",
+            "probability": 36,
+            "delta": {
+              "direction": "down",
+              "value": 4
+            }
+          }
+        ],
+        "glyph": "film",
+        "theme": "bollywood",
+        "activeMarkets": 8
+      },
+      "market": {
+        "title": "Animal Park release in 2024?",
+        "probability": 36,
+        "delta": {
+          "direction": "down",
+          "value": 4
+        }
+      }
+    }
+  },
+  {
+    "id": "ind-vs-aus-odi--top",
+    "title": "Will India win the match?",
+    "sourcePath": "eventsPage.json#featured/ind-vs-aus-odi",
+    "source": {
+      "id": "ind-vs-aus-odi",
+      "title": "India vs Australia ODI",
+      "mostPopular": {
+        "question": "Will India win the match?",
+        "probability": 74,
+        "delta": {
+          "direction": "up",
+          "value": 8
+        },
+        "tone": "emerald"
+      },
+      "glyph": "cricket",
+      "accent": "emerald",
+      "badge": {
+        "label": "LIVE",
+        "live": true
+      },
+      "delta": {
+        "direction": "up",
+        "value": 12
+      },
+      "type": {
+        "glyph": "cricket",
+        "label": "International Cricket"
+      },
+      "meta": "Today · 2:00 PM · Ahmedabad",
+      "markets": 6,
+      "traders": "82K",
+      "entities": [
+        {
+          "name": "Virat Kohli",
+          "glyph": "cricket",
+          "accent": "emerald"
+        },
+        {
+          "name": "BCCI",
+          "glyph": "government",
+          "accent": "indigo"
+        },
+        {
+          "name": "ICC",
+          "glyph": "trophy",
+          "accent": "amber"
+        }
+      ],
+      "moreEntities": 3
+    }
+  },
+  {
+    "id": "rbi-mpc-meeting--top",
+    "title": "Will repo rate be cut?",
+    "sourcePath": "eventsPage.json#featured/rbi-mpc-meeting",
+    "source": {
+      "id": "rbi-mpc-meeting",
+      "title": "RBI MPC Meeting",
+      "mostPopular": {
+        "question": "Will repo rate be cut?",
+        "probability": 27,
+        "delta": {
+          "direction": "down",
+          "value": 4
+        },
+        "tone": "red"
+      },
+      "glyph": "bank",
+      "accent": "indigo",
+      "badge": {
+        "label": "TOMORROW"
+      },
+      "delta": {
+        "direction": "up",
+        "value": 6
+      },
+      "type": {
+        "glyph": "government",
+        "label": "Monetary Policy"
+      },
+      "meta": "Tomorrow · 10:30 AM · Mumbai",
+      "markets": 4,
+      "traders": "28K",
+      "entities": [
+        {
+          "name": "RBI",
+          "glyph": "bank",
+          "accent": "indigo"
+        },
+        {
+          "name": "Inflation",
+          "glyph": "chart",
+          "accent": "rose"
+        },
+        {
+          "name": "Repo Rate",
+          "glyph": "money",
+          "accent": "amber"
+        }
+      ],
+      "moreEntities": 2
+    }
+  },
+  {
+    "id": "war-3-release--top",
+    "title": "Will War 3 gross ₹500 cr?",
+    "sourcePath": "eventsPage.json#featured/war-3-release",
+    "source": {
+      "id": "war-3-release",
+      "title": "War 3 Release",
+      "mostPopular": {
+        "question": "Will War 3 gross ₹500 cr?",
+        "probability": 68,
+        "delta": {
+          "direction": "up",
+          "value": 11
+        },
+        "tone": "emerald"
+      },
+      "glyph": "film",
+      "accent": "rose",
+      "badge": {
+        "label": "27 OCT"
+      },
+      "delta": {
+        "direction": "up",
+        "value": 18
+      },
+      "type": {
+        "glyph": "film",
+        "label": "Film Release"
+      },
+      "meta": "27 Oct · 10:00 AM · Nationwide",
+      "markets": 5,
+      "traders": "45K",
+      "entities": [
+        {
+          "name": "Hrithik Roshan",
+          "glyph": "film",
+          "accent": "rose"
+        },
+        {
+          "name": "YRF",
+          "glyph": "camera",
+          "accent": "violet"
+        },
+        {
+          "name": "Bollywood",
+          "glyph": "drama",
+          "accent": "orange"
+        }
+      ],
+      "moreEntities": 2
+    }
+  },
+  {
+    "id": "delhi-assembly-elections--top",
+    "title": "Which party will win Delhi?",
+    "sourcePath": "eventsPage.json#featured/delhi-assembly-elections",
+    "source": {
+      "id": "delhi-assembly-elections",
+      "title": "Delhi Assembly Elections",
+      "mostPopular": {
+        "question": "Which party will win Delhi?",
+        "probability": 53,
+        "delta": {
+          "direction": "down",
+          "value": 5
+        },
+        "tone": "amber"
+      },
+      "glyph": "election",
+      "accent": "violet",
+      "badge": {
+        "label": "30 OCT"
+      },
+      "delta": {
+        "direction": "up",
+        "value": 9
+      },
+      "type": {
+        "glyph": "election",
+        "label": "Election"
+      },
+      "meta": "30 Oct – 5 Feb '25 · Delhi",
+      "markets": 12,
+      "traders": "105K",
+      "entities": [
+        {
+          "name": "BJP",
+          "glyph": "lotus",
+          "accent": "orange"
+        },
+        {
+          "name": "AAP",
+          "glyph": "broom",
+          "accent": "sky"
+        },
+        {
+          "name": "Congress",
+          "glyph": "hand",
+          "accent": "emerald"
+        }
+      ],
+      "moreEntities": 1
+    }
+  },
+  {
+    "id": "ind-vs-aus-odi--explore-top",
+    "title": "India to win the match?",
+    "sourcePath": "explore.json#featuredEvents/ind-vs-aus-odi",
+    "source": {
+      "id": "ind-vs-aus-odi",
+      "title": "India vs Australia ODI",
+      "topPrediction": {
+        "title": "India to win the match?",
+        "probability": 74
+      },
+      "glyph": "cricket",
+      "accent": "emerald",
+      "date": "Today · 2:00 PM",
+      "markets": 6,
+      "traders": "8.4K"
+    }
+  },
+  {
+    "id": "lok-sabha-2029--explore-top",
+    "title": "NDA to get majority?",
+    "sourcePath": "explore.json#featuredEvents/lok-sabha-2029",
+    "source": {
+      "id": "lok-sabha-2029",
+      "title": "2029 Lok Sabha Elections",
+      "topPrediction": {
+        "title": "NDA to get majority?",
+        "probability": 68
+      },
+      "glyph": "election",
+      "accent": "violet",
+      "date": "Apr – May 2029",
+      "markets": 12,
+      "traders": "41.2K"
+    }
+  },
+  {
+    "id": "ipl-2027--explore-top",
+    "title": "MI to win IPL 2027?",
+    "sourcePath": "explore.json#featuredEvents/ipl-2027",
+    "source": {
+      "id": "ipl-2027",
+      "title": "IPL 2027",
+      "topPrediction": {
+        "title": "MI to win IPL 2027?",
+        "probability": 31
+      },
+      "glyph": "trophy",
+      "accent": "amber",
+      "date": "Mar – May 2027",
+      "markets": 24,
+      "traders": "31.5K"
+    }
+  },
+  {
+    "id": "union-budget-2028--explore-top",
+    "title": "Fiscal deficit below 4.5%?",
+    "sourcePath": "explore.json#featuredEvents/union-budget-2028",
+    "source": {
+      "id": "union-budget-2028",
+      "title": "Union Budget 2028",
+      "topPrediction": {
+        "title": "Fiscal deficit below 4.5%?",
+        "probability": 55
+      },
+      "glyph": "money",
+      "accent": "indigo",
+      "date": "1 Feb 2028",
+      "markets": 9,
+      "traders": "12.7K"
+    }
+  }
+]

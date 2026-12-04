@@ -1,5 +1,11 @@
 # Raayo — Frontend Architecture
 
+For the verified backend-readiness baseline and proposed server contracts, see
+[`docs/backend/REPOSITORY_AUDIT.md`](docs/backend/REPOSITORY_AUDIT.md) and
+[`docs/backend/DOMAIN_MODEL.md`](docs/backend/DOMAIN_MODEL.md). The Phase 1 API
+foundation is documented in [`services/api/README.md`](services/api/README.md).
+The product API suggestions in this document are not live contracts.
+
 Raayo is an event-first prediction intelligence platform. The core information
 hierarchy is:
 
@@ -118,4 +124,7 @@ GET  /notifications        / POST /notifications/read-all
 WS   /live                 → probability ticks { marketId, probability }
 ```
 
-Types in `src/types/index.ts` are the source of truth for these payloads.
+Types in `src/types/index.ts` describe the current frontend presentation
+payloads. Authoritative API contracts require runtime validation, stable
+resource IDs, authorization and asynchronous states as documented in the
+backend domain model.

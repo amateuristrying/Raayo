@@ -32,21 +32,21 @@
     {
       "id": "mover-kalki",
       "rank": 1,
-      "emoji": "🎬",
+      "glyph": "film",
       "title": "Kalki 2898 AD crosses ₹1000 cr?",
       "delta": { "direction": "up", "value": 15 }
     },
     {
       "id": "mover-kohli",
       "rank": 2,
-      "emoji": "🏏",
+      "glyph": "cricket",
       "title": "Virat Kohli to score 100+ runs?",
       "delta": { "direction": "up", "value": 12 }
     },
     {
       "id": "mover-rbi",
       "rank": 3,
-      "emoji": "🏛️",
+      "glyph": "government",
       "title": "RBI cut repo rate in June?",
       "delta": { "direction": "down", "value": 11 }
     }
@@ -54,7 +54,7 @@
   "recentlyResolved": [
     {
       "id": "resolved-csk",
-      "emoji": "🏆",
+      "glyph": "trophy",
       "title": "CSK to qualify for IPL Playoffs 2024?",
       "outcome": "Yes",
       "probability": 92

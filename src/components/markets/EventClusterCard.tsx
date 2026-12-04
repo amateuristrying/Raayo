@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/cn";
@@ -31,10 +32,10 @@ function ClusterCover({ cluster }: { cluster: EventCluster }) {
       <div className="absolute -top-10 -right-6 size-28 rounded-full bg-white/10" />
       <div className="absolute -right-12 bottom-[-3.5rem] size-32 rounded-full bg-white/10" />
       <span className="absolute right-5 text-4xl opacity-25" aria-hidden>
-        {cluster.emoji}
+        <Glyph name={cluster.glyph} />
       </span>
       <p className="relative flex items-center gap-2 text-sm font-bold tracking-wide text-white uppercase">
-        <span aria-hidden>{cluster.emoji}</span>
+        <span aria-hidden><Glyph name={cluster.glyph} /></span>
         {cluster.title}
       </p>
       <p className="relative mt-1 text-xs font-medium text-white/80">

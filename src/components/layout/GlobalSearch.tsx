@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { useMemo, useRef, useState } from "react";
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
@@ -21,7 +22,7 @@ function ResultRow({
       className="flex w-full cursor-pointer items-center gap-2.5 px-3.5 py-2 text-left transition-colors hover:bg-slate-50"
     >
       <span className="text-base" aria-hidden>
-        {result.emoji}
+        <Glyph name={result.glyph} />
       </span>
       <span className="min-w-0 flex-1">
         <span className="block truncate text-[13px] font-medium text-slate-800">
@@ -125,7 +126,7 @@ export function GlobalSearch() {
                   onClick={() => setQuery(search.label)}
                   className="flex w-full cursor-pointer items-center gap-2.5 px-3.5 py-2 text-left text-[13px] font-medium text-slate-700 transition-colors hover:bg-slate-50"
                 >
-                  <span aria-hidden>{search.emoji}</span>
+                  <span aria-hidden><Glyph name={search.glyph} /></span>
                   {search.label}
                 </button>
               ))}

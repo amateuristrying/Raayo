@@ -75,7 +75,7 @@ export interface AiPulse {
 export interface Category {
   id: string;
   name: string;
-  emoji?: string;
+  glyph?: string;
   count?: number;
 }
 
@@ -92,7 +92,7 @@ export interface ClusterMarket {
 export interface EventCluster {
   id: string;
   title: string;
-  emoji: string;
+  glyph: string;
   theme: ClusterTheme;
   activeMarkets: number;
   markets: ClusterMarket[];
@@ -141,14 +141,14 @@ export interface EndingSoonMarket {
 export interface TopMover {
   id: string;
   rank: number;
-  emoji: string;
+  glyph: string;
   title: string;
   delta: Delta;
 }
 
 export interface ResolvedMarket {
   id: string;
-  emoji: string;
+  glyph: string;
   title: string;
   outcome: "Yes" | "No";
   probability: number;
@@ -179,7 +179,7 @@ export interface PageMetric {
 
 export interface TrendingSearch {
   id: string;
-  emoji: string;
+  glyph: string;
   label: string;
 }
 
@@ -192,7 +192,7 @@ export interface ExploreEntity {
   id: string;
   name: string;
   type: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   markets: number;
   traders: string;
@@ -201,7 +201,7 @@ export interface ExploreEntity {
 export interface ExploreCategory {
   id: string;
   name: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   markets: number;
   traders: string;
@@ -211,7 +211,7 @@ export interface ExploreCategory {
 export interface FeaturedEvent {
   id: string;
   title: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   date: string;
   topPrediction: { title: string; probability: number };
@@ -223,7 +223,7 @@ export interface GraphNode {
   id: string;
   name: string;
   type: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
 }
 
@@ -257,7 +257,7 @@ export interface RailTrendingSearch {
 export interface RecommendedEntity {
   id: string;
   name: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   markets: number;
 }
@@ -265,7 +265,7 @@ export interface RecommendedEntity {
 export interface Collection {
   id: string;
   title: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   markets: number;
 }
@@ -311,25 +311,25 @@ export interface EventStatusFilter {
 export interface EventCategoryFilter {
   id: string;
   label: string;
-  emoji?: string;
+  glyph?: string;
   /** Renders a chevron for the overflow pill. */
   more?: boolean;
 }
 
 export interface RelatedEntity {
   name: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
 }
 
 export interface FeaturedEventData {
   id: string;
   title: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   badge: { label: string; live?: boolean };
   delta: Delta;
-  type: { emoji: string; label: string };
+  type: { glyph: string; label: string };
   meta: string;
   markets: number;
   traders: string;
@@ -346,13 +346,13 @@ export interface FeaturedEventData {
 export interface LiveEventData {
   id: string;
   title: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   traders: string;
 }
 
 export interface CountdownTile {
-  emoji: string;
+  glyph: string;
   accent: Accent;
 }
 
@@ -383,7 +383,7 @@ export interface HeatmapData {
 export interface CalendarEntry {
   id: string;
   time: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   title: string;
   location: string;
@@ -392,7 +392,7 @@ export interface CalendarEntry {
 
 export interface RecentEvent {
   id: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   title: string;
   meta: string;
@@ -401,7 +401,7 @@ export interface RecentEvent {
 
 export interface FollowedEvent {
   id: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   title: string;
   markets: number;
@@ -413,7 +413,7 @@ export interface FollowedEvent {
 export interface FeaturedCategory {
   id: string;
   name: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   description: string;
   markets: number;
@@ -425,7 +425,7 @@ export interface FeaturedCategory {
 export interface CategoryGridItem {
   id: string;
   name: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   description: string;
   markets: number;
@@ -446,7 +446,7 @@ export interface CategoryInsight {
 
 export interface CategoryComparisonRow {
   id: string;
-  emoji: string;
+  glyph: string;
   name: string;
   markets: number;
   events: number;
@@ -469,14 +469,14 @@ export interface CategoryHeatmapData {
 export interface TrendingTopic {
   id: string;
   rank: number;
-  emoji: string;
+  glyph: string;
   name: string;
   status: "live" | "starting";
 }
 
 export interface UpcomingEvent {
   id: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   title: string;
   starts: string;
@@ -484,7 +484,7 @@ export interface UpcomingEvent {
 
 export interface TopEntity {
   id: string;
-  emoji: string;
+  glyph: string;
   accent: Accent;
   name: string;
   type: string;

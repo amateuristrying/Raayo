@@ -1,7 +1,7 @@
 import { Check, Plus } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/cn";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { OutcomeChip } from "@/components/ui/OutcomeChip";
 import { TrendDelta } from "@/components/ui/TrendDelta";
 import { exploreData } from "@/data";
@@ -44,7 +44,7 @@ function RecommendedEntitiesCard({ items }: { items: RecommendedEntity[] }) {
           const following = isFollowing(follows, entity.id);
           return (
             <li key={entity.id} className="flex items-center gap-2.5">
-              <EmojiTile emoji={entity.emoji} accent={entity.accent} />
+              <GlyphTile glyph={entity.glyph} accent={entity.accent} />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[13px] font-semibold text-slate-800">
                   {entity.name}
@@ -81,8 +81,8 @@ function PopularCollectionsCard({ items }: { items: Collection[] }) {
       <ul className="flex flex-col gap-3">
         {items.map((collection) => (
           <li key={collection.id} className="flex items-center gap-2.5">
-            <EmojiTile
-              emoji={collection.emoji}
+            <GlyphTile
+              glyph={collection.glyph}
               accent={collection.accent}
               shape="rounded"
             />

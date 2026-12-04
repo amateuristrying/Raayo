@@ -1,6 +1,7 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { Sparkles } from "lucide-react";
 import { Card } from "@/components/ui/Card";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { EventStatusBadge } from "@/components/ui/EventStatusBadge";
 import { OutcomeChip } from "@/components/ui/OutcomeChip";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -28,7 +29,7 @@ function TrendingTopicsCard({ topics }: { topics: TrendingTopic[] }) {
               {topic.rank}
             </span>
             <span className="text-sm" aria-hidden>
-              {topic.emoji}
+              <Glyph name={topic.glyph} />
             </span>
             <span className="flex-1 truncate text-[13px] font-semibold text-slate-800">
               {topic.name}
@@ -47,7 +48,7 @@ function UpcomingEventsCard({ events }: { events: UpcomingEvent[] }) {
       <ul className="flex flex-col gap-3">
         {events.map((event) => (
           <li key={event.id} className="flex items-center gap-2.5">
-            <EmojiTile emoji={event.emoji} accent={event.accent} />
+            <GlyphTile glyph={event.glyph} accent={event.accent} />
             <span className="min-w-0 flex-1">
               <span className="block truncate text-[13px] font-semibold text-slate-800">
                 {event.title}
@@ -73,7 +74,7 @@ function TopEntitiesCard({ entities }: { entities: TopEntity[] }) {
       <ul className="flex flex-col gap-3">
         {entities.map((entity) => (
           <li key={entity.id} className="flex items-center gap-2.5">
-            <EmojiTile emoji={entity.emoji} accent={entity.accent} />
+            <GlyphTile glyph={entity.glyph} accent={entity.accent} />
             <span className="flex-1 truncate text-[13px] font-semibold text-slate-800">
               {entity.name}
             </span>

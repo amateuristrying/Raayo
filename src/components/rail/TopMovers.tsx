@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { TrendDelta } from "@/components/ui/TrendDelta";
 import type { TopMover } from "@/types";
 import { RailCard } from "./RailCard";
@@ -16,7 +17,7 @@ export function TopMovers({ movers }: TopMoversProps) {
               {mover.rank}
             </span>
             <span className="flex size-9 shrink-0 items-center justify-center rounded-xl border border-slate-100 bg-slate-50 text-base">
-              {mover.emoji}
+              <Glyph name={mover.glyph} />
             </span>
             <p className="flex-1 text-[13px] leading-snug font-medium text-slate-700">
               {mover.title}

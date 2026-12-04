@@ -1,7 +1,8 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { useNavigate } from "react-router-dom";
 import { Card } from "@/components/ui/Card";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import type { CategoryGridItem } from "@/types";
 
 interface CategoryGridCardProps {
@@ -16,8 +17,8 @@ export const CategoryGridCard = memo(function CategoryGridCard({
   return (
     <Card hoverable className="anim-item flex cursor-pointer flex-col p-3.5" onClick={() => navigate(`/search?${new URLSearchParams({ q: category.name, type: "Category" })}`)}>
       <div className="flex items-start gap-2.5">
-        <EmojiTile
-          emoji={category.emoji}
+        <GlyphTile
+          glyph={category.glyph}
           accent={category.accent}
           variant="soft"
           shape="rounded"
@@ -46,7 +47,7 @@ export const CategoryGridCard = memo(function CategoryGridCard({
           Pred.
         </span>
         <span className="shrink-0 text-[10px] font-bold text-slate-500">
-          <span aria-hidden>🔥</span> {category.today}
+          <Glyph name="flame" /> {category.today}
         </span>
       </div>
     </Card>

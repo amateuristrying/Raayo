@@ -1,0 +1,63 @@
+{
+  "domain": {
+    "name": "RaayoOracle",
+    "version": "1",
+    "chainId": "31337",
+    "verifyingContract": "0x0000000000000000000000000000000000001000",
+    "salt": "0x1514f92a532b03378f6923820f94bff0e319a0ea870c4bdc2719549a07ae77e6"
+  },
+  "params": {
+    "specHash": "0x27e338db3ae342f47d6befff167d6aa66a6b5c4f48d3d037d487308d488ad522",
+    "questionHash": "0x57ef951edc7dfe86396a8de046862c8d36d2663b3255f39154121544fdcad380",
+    "rulesHash": "0x059d0d1335799bb638925b919e0c7b7927591765f5afe753ae594cb802c22fde",
+    "schemaHash": "0xbc5b9313dab53475ee8c779ce3884a8e997d7f03ca9c3be3f6d4357ef3e4db6f",
+    "profilePolicyHash": "0x29ee6478eb7257af35aabdf4599dbdaeebb6469e63324349b92610c2179f6fbf",
+    "resultType": 3,
+    "minimum": "0",
+    "maximum": "1000",
+    "profileId": 1,
+    "observationStart": "100",
+    "observationEnd": "200",
+    "sourceCutoff": "300",
+    "proposalDeadline": "400",
+    "reviewDelay": "10",
+    "finalDeadline": "500"
+  },
+  "requester": "0x0000000000000000000000000000000000002000",
+  "nonce": "0",
+  "operators": [
+    "0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718",
+    "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+    "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69",
+    "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf"
+  ],
+  "report": {
+    "requestId": "0x88a56057a5973a90594e75c422089475a74a8cdca5aeeb459204c6061ae261e4",
+    "specHash": "0x27e338db3ae342f47d6befff167d6aa66a6b5c4f48d3d037d487308d488ad522",
+    "schemaHash": "0xbc5b9313dab53475ee8c779ce3884a8e997d7f03ca9c3be3f6d4357ef3e4db6f",
+    "profilePolicyHash": "0x29ee6478eb7257af35aabdf4599dbdaeebb6469e63324349b92610c2179f6fbf",
+    "mechanismPolicyHash": "0x37bf0be013c06f6b6fa0c391fec67e76300c6ed72e719065d3218eb50f1d2070",
+    "configHash": "0xcb08aeb9aa8d358de1aef2f118072ddebf98badb0d8562da4f0ac82c19107a45",
+    "epoch": 1,
+    "resultType": 3,
+    "encodingVersion": 1,
+    "value": "0x000000000000000000000000000000000000000000000000000000000000002a",
+    "evidenceHash": "0xe5d5df100ecbcb46c87386310ea91bfb71e348effc033633a0730fa681bfd2c4",
+    "sourceCutoff": "300"
+  },
+  "expected": {
+    "configuration": "0xcb08aeb9aa8d358de1aef2f118072ddebf98badb0d8562da4f0ac82c19107a45",
+    "separator": "0xc86515fcd3c46d73675556dddf388fa3912ee7ec6260b6de489006ec4c95067a",
+    "constraints": "0x8f3fbb128fc631d997a7727ae01bc7404051257b9ac5f8a76c91657a165869b6",
+    "envelope": "0xec1badd91ce583e2e4033694798643f0fa215d7f9dd6fdb33a6d52a120d75110",
+    "requestId": "0x88a56057a5973a90594e75c422089475a74a8cdca5aeeb459204c6061ae261e4",
+    "result": "0xdff420ab47d5a9275f7abca9b05bbf06a54b56618244c0726962568bec51eaed",
+    "digest": "0xb7f322b75755f9609f73e790ced5f735c2ba0c9da6f9c45219b9dee18b7caf24",
+    "signatures": [
+      "0x32df289f867fbff716c7445e9ccc8cd40ce4591c6c7f2265337988dcfaa043ca79e09e977e5696e45576fda8d4fb3fd15a874e36a3e3177c8fa49904d22988161b",
+      "0xd89a8e19a3bfb97c0813b51876fe1f7a1c0cae2d6cf5cd574d6b881b0bc51c2f1384eb2cf9f32725089ade5cc647b5031d54a2b37451c3efcb94d81f16b35e9b1b",
+      "0xc51ef6e33ab07b207a18655821e52ff3f74e9d9396d4bd284f2ffe0eabf9cc337276f0d0df52f7910d2c6c53f07a50e48c0f6cc073608624952aa7a821ea78ab1c",
+      "0x678286fdfbb7d1af555639b3b4642d3dc1a67e792e07a69300c47605b584f2194a59a6b84362595ad01e7272bfceaa53b36f5b1524abfe0eea6b3020dcaf718c1b"
+    ]
+  }
+}

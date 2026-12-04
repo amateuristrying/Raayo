@@ -1,37 +1,38 @@
+import { Glyph } from "./Glyph";
 import { cn } from "@/lib/cn";
 import { accentGradients, accentSoftBackgrounds } from "@/lib/accents";
 import type { Accent } from "@/types";
 
-type EmojiTileSize = "xs" | "sm" | "md" | "lg";
-type EmojiTileShape = "circle" | "rounded";
-type EmojiTileVariant = "gradient" | "soft";
+type GlyphTileSize = "xs" | "sm" | "md" | "lg";
+type GlyphTileShape = "circle" | "rounded";
+type GlyphTileVariant = "gradient" | "soft";
 
-interface EmojiTileProps {
-  emoji: string;
+interface GlyphTileProps {
+  glyph: string;
   accent: Accent;
-  size?: EmojiTileSize;
-  shape?: EmojiTileShape;
+  size?: GlyphTileSize;
+  shape?: GlyphTileShape;
   /** "soft" renders a light tinted background instead of the gradient. */
-  variant?: EmojiTileVariant;
+  variant?: GlyphTileVariant;
   className?: string;
 }
 
-const sizeClasses: Record<EmojiTileSize, string> = {
+const sizeClasses: Record<GlyphTileSize, string> = {
   xs: "size-5 text-[10px]",
   sm: "size-8 text-sm",
   md: "size-9 text-base",
   lg: "size-14 text-2xl",
 };
 
-/** Gradient or soft-tinted tile with a centered emoji — entity artwork stand-in. */
-export function EmojiTile({
-  emoji,
+/** Gradient or soft-tinted tile with a centered glyph — entity artwork stand-in. */
+export function GlyphTile({
+  glyph,
   accent,
   size = "md",
   shape = "circle",
   variant = "gradient",
   className,
-}: EmojiTileProps) {
+}: GlyphTileProps) {
   return (
     <span
       aria-hidden
@@ -45,7 +46,7 @@ export function EmojiTile({
         className,
       )}
     >
-      {emoji}
+      <Glyph name={glyph} />
     </span>
   );
 }

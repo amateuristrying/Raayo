@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { cn } from "@/lib/cn";
 import { Card } from "@/components/ui/Card";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import type { CountdownEventData } from "@/types";
 
@@ -19,9 +19,9 @@ const CountdownCard = memo(function CountdownCard({
       <div className="flex items-center gap-2.5">
         <span className="flex shrink-0">
           {item.tiles.map((tile, index) => (
-            <EmojiTile
+            <GlyphTile
               key={index}
-              emoji={tile.emoji}
+              glyph={tile.glyph}
               accent={tile.accent}
               size="sm"
               className={cn("ring-2 ring-white", index > 0 && "-ml-2.5")}

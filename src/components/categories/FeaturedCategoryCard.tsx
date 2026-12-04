@@ -1,9 +1,10 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/cn";
 import { accentGradients } from "@/lib/accents";
 import { Card } from "@/components/ui/Card";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import type { FeaturedCategory } from "@/types";
 
 interface FeaturedCategoryCardProps {
@@ -45,11 +46,11 @@ export const FeaturedCategoryCard = memo(function FeaturedCategoryCard({
           <div className="absolute -top-8 -right-8 size-24 rounded-full bg-white/10" />
           <div className="absolute -bottom-10 -left-6 size-24 rounded-full bg-white/10" />
           <span className="relative text-4xl opacity-90 drop-shadow-sm" aria-hidden>
-            {category.emoji}
+            <Glyph name={category.glyph} />
           </span>
         </div>
-        <EmojiTile
-          emoji={category.emoji}
+        <GlyphTile
+          glyph={category.glyph}
           accent={category.accent}
           size="lg"
           className="absolute left-4 -bottom-6 ring-4 ring-white shadow-card"

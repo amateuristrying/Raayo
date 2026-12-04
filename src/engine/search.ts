@@ -20,15 +20,15 @@ export interface SearchResult {
   type: SearchResultType;
   title: string;
   subtitle?: string;
-  emoji: string;
+  glyph: string;
   /** Present on market results so the UI can open the prediction modal. */
   probability?: number;
 }
 
-const marketEmoji: Record<MarketIcon, string> = {
-  chart: "📈",
-  flame: "🔥",
-  hourglass: "⏳",
+const marketGlyph: Record<MarketIcon, string> = {
+  chart: "chart",
+  flame: "flame",
+  hourglass: "hourglass",
 };
 
 function buildIndex(): SearchResult[] {
@@ -40,7 +40,7 @@ function buildIndex(): SearchResult[] {
       type: "Market",
       title: market.title,
       subtitle: `${market.category} · ${market.closes}`,
-      emoji: marketEmoji[market.icon],
+      glyph: marketGlyph[market.icon],
       probability: market.probability,
     });
   }
@@ -51,7 +51,7 @@ function buildIndex(): SearchResult[] {
       type: "Event",
       title: cluster.title,
       subtitle: `${cluster.activeMarkets} active markets`,
-      emoji: cluster.emoji,
+      glyph: cluster.glyph,
     });
     for (const market of cluster.markets) {
       index.push({
@@ -59,7 +59,7 @@ function buildIndex(): SearchResult[] {
         type: "Market",
         title: market.title,
         subtitle: cluster.title,
-        emoji: cluster.emoji,
+        glyph: cluster.glyph,
         probability: market.probability,
       });
     }
@@ -71,7 +71,7 @@ function buildIndex(): SearchResult[] {
       type: "Event",
       title: event.title,
       subtitle: event.meta,
-      emoji: event.emoji,
+      glyph: event.glyph,
     });
   }
 
@@ -81,7 +81,7 @@ function buildIndex(): SearchResult[] {
       type: "Entity",
       title: entity.name,
       subtitle: `${entity.type} · ${entity.markets} markets`,
-      emoji: entity.emoji,
+      glyph: entity.glyph,
     });
   }
 
@@ -91,7 +91,7 @@ function buildIndex(): SearchResult[] {
       type: "Category",
       title: category.name,
       subtitle: category.description,
-      emoji: category.emoji,
+      glyph: category.glyph,
     });
   }
 
@@ -101,7 +101,7 @@ function buildIndex(): SearchResult[] {
       type: "Event",
       title: event.title,
       subtitle: `${event.markets} markets`,
-      emoji: event.emoji,
+      glyph: event.glyph,
     });
   }
   for (const entity of exploreData.rail.recommendedEntities) {
@@ -110,7 +110,7 @@ function buildIndex(): SearchResult[] {
       type: "Entity",
       title: entity.name,
       subtitle: `${entity.markets} markets`,
-      emoji: entity.emoji,
+      glyph: entity.glyph,
     });
   }
   return index.filter(
@@ -131,7 +131,7 @@ export function browseAll(): SearchResult[] {
       type: "Market",
       title: market.title,
       subtitle: market.category ?? "Prediction market",
-      emoji: "",
+      glyph: "",
       probability: market.probability,
     })),
     ...nonMarkets,

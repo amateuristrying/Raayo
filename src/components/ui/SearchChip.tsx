@@ -1,14 +1,15 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { cn } from "@/lib/cn";
 import { useNavigate } from "react-router-dom";
 
 interface SearchChipProps {
   label: string;
-  emoji?: string;
+  glyph?: string;
   className?: string;
 }
 
 /** Tappable search suggestion chip. */
-export function SearchChip({ label, emoji, className }: SearchChipProps) {
+export function SearchChip({ label, glyph, className }: SearchChipProps) {
   const navigate = useNavigate();
   return (
     <button
@@ -19,7 +20,7 @@ export function SearchChip({ label, emoji, className }: SearchChipProps) {
         className,
       )}
     >
-      {emoji && <span aria-hidden>{emoji}</span>}
+      {glyph && <span aria-hidden><Glyph name={glyph} /></span>}
       {label}
     </button>
   );

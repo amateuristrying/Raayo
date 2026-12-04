@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { Card } from "@/components/ui/Card";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Sparkline } from "@/components/ui/Sparkline";
@@ -44,7 +45,7 @@ export function ComparisonTable({ rows }: ComparisonTableProps) {
             <tr key={row.id} className="border-t border-slate-100">
               <td className="py-2.5 pr-2">
                 <span className="flex items-center gap-1.5 text-xs font-semibold whitespace-nowrap text-slate-800">
-                  <span aria-hidden>{row.emoji}</span>
+                  <span aria-hidden><Glyph name={row.glyph} /></span>
                   {row.name}
                 </span>
               </td>

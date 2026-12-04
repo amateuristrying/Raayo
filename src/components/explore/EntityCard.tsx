@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { useNavigate } from "react-router-dom";
 import { cn } from "@/lib/cn";
@@ -27,7 +28,7 @@ export const EntityCard = memo(function EntityCard({ entity }: EntityCardProps) 
         <div className="absolute -top-8 -right-8 size-24 rounded-full bg-white/10" />
         <div className="absolute -bottom-10 -left-6 size-24 rounded-full bg-white/10" />
         <span className="relative text-5xl drop-shadow-sm" aria-hidden>
-          {entity.emoji}
+          <Glyph name={entity.glyph} />
         </span>
       </div>
       <div className="p-3.5">

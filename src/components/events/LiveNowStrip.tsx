@@ -1,5 +1,5 @@
 import { memo } from "react";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import type { LiveEventData } from "@/types";
 
@@ -15,8 +15,8 @@ const LiveEventCard = memo(function LiveEventCard({
   return (
     <div className="anim-item relative flex items-center gap-3 overflow-hidden rounded-xl bg-brand-950 p-3 pr-12 shadow-card">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(220px_90px_at_15%_0%,rgba(106,82,212,0.35),transparent_70%)]" />
-      <EmojiTile
-        emoji={item.emoji}
+      <GlyphTile
+        glyph={item.glyph}
         accent={item.accent}
         shape="rounded"
         className="relative"

@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { Users } from "lucide-react";
 import { cn } from "@/lib/cn";
 import type { Category } from "@/types";
@@ -24,7 +25,7 @@ export function CategoryChip({ category, active, onSelect }: CategoryChipProps) 
       {category.id === "following" && (
         <Users className={cn("size-4", active ? "text-white" : "text-slate-400")} />
       )}
-      {category.emoji && <span className="text-[15px] leading-none">{category.emoji}</span>}
+      {category.glyph && <span className="text-[15px] leading-none"><Glyph name={category.glyph} /></span>}
       {category.name}
       {category.count !== undefined && (
         <span

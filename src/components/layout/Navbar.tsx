@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Plus, Menu, X } from "lucide-react";
+import { Plus, Menu, X, Search } from "lucide-react";
 import { useState } from "react";
 import { navSections } from "./Sidebar";
 import { Button } from "@/components/ui/Button";
@@ -8,6 +8,8 @@ import { openCreateMarket } from "@/engine/ui";
 import { GlobalSearch } from "./GlobalSearch";
 import { NotificationsMenu } from "./NotificationsMenu";
 import { ProfileMenu } from "./ProfileMenu";
+import { demoMode } from "@/lib/catalog";
+import { AccountMenu } from "@/components/account/AccountUi";
 
 function Logo() {
   return (
@@ -38,18 +40,41 @@ export function Navbar() {
           <Logo />
         </div>
         <div className="navbar-search flex flex-1 justify-start">
-          <GlobalSearch />
+          {demoMode ? (
+            <GlobalSearch />
+          ) : (
+            <Link
+              to="/search"
+              className="flex items-center gap-2 text-sm text-slate-500"
+            >
+              <Search size={18} /> Search markets
+            </Link>
+          )}
         </div>
         <div className="flex shrink-0 items-center gap-2">
-          <Button
-            icon={<Plus className="size-4" />}
-            className="navbar-create mr-2"
-            onClick={openCreateMarket}
-          >
-            Create Market
-          </Button>
-          <NotificationsMenu />
-          <ProfileMenu />
+          {demoMode ? (
+            <>
+              <Button
+                icon={<Plus className="size-4" />}
+                className="navbar-create mr-2"
+                onClick={openCreateMarket}
+              >
+                Create Market
+              </Button>
+              <NotificationsMenu />
+              <ProfileMenu />
+            </>
+          ) : (
+            <>
+              <Link
+                to="/create"
+                className="navbar-create mr-1 hidden items-center gap-1.5 rounded-xl px-3 py-1.5 text-sm font-semibold text-brand-700 transition-colors hover:bg-brand-50 md:flex"
+              >
+                <Plus className="size-4" /> Propose market
+              </Link>
+              <AccountMenu />
+            </>
+          )}
         </div>
       </div>
       {menuOpen && (

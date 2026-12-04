@@ -23,7 +23,7 @@ export function DiscoveryCard({ searches }: DiscoveryCardProps) {
           {searches.map((search) => (
             <SearchChip
               key={search.id}
-              emoji={search.emoji}
+              glyph={search.glyph}
               label={search.label}
               className="anim-chip"
             />

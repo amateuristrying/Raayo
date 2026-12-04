@@ -13,4 +13,8 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  optimizeDeps: {
+    exclude: ["three", "three/webgpu", "three/tsl", "stats-gl", "lil-gui"],
+    entries: ["index.html", "src/**/*.{ts,tsx}"],
+  },
 });

@@ -1,5 +1,5 @@
 import { cn } from "@/lib/cn";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { EventStatusBadge } from "@/components/ui/EventStatusBadge";
 import { eventsPageData } from "@/data";
 import { followsStore, isFollowing, toggleFollow } from "@/engine/follows";
@@ -14,8 +14,8 @@ function CalendarItem({ entry }: { entry: CalendarEntry }) {
       <span className="w-14 shrink-0 text-xs font-bold text-slate-900">
         {entry.time}
       </span>
-      <EmojiTile
-        emoji={entry.emoji}
+      <GlyphTile
+        glyph={entry.glyph}
         accent={entry.accent}
         size="sm"
         shape="rounded"
@@ -51,7 +51,7 @@ function RecentlyAddedCard({ items }: { items: RecentEvent[] }) {
       <ul className="flex flex-col gap-3">
         {items.map((item) => (
           <li key={item.id} className="flex items-center gap-2.5">
-            <EmojiTile emoji={item.emoji} accent={item.accent} />
+            <GlyphTile glyph={item.glyph} accent={item.accent} />
             <span className="min-w-0 flex-1">
               <span className="block truncate text-[13px] font-semibold text-slate-800">
                 {item.title}
@@ -79,7 +79,7 @@ function MostFollowedCard({ items }: { items: FollowedEvent[] }) {
           const following = isFollowing(follows, item.id);
           return (
             <li key={item.id} className="flex items-center gap-2.5">
-              <EmojiTile emoji={item.emoji} accent={item.accent} />
+              <GlyphTile glyph={item.glyph} accent={item.accent} />
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[13px] font-semibold text-slate-800">
                   {item.title}

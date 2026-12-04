@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { useState } from "react";
 import { ArrowUpRight, Bookmark, Check, Plus, TrendingUp } from "lucide-react";
 import { eventClusters, eventsPageData, exploreData } from "@/data";
@@ -50,7 +51,7 @@ export function DiscoveryResult({ result }: { result: SearchResult }) {
     <>
       <article className="discovery-result anim-item flex items-center gap-3 border-b border-slate-200 py-4">
         <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-xl text-brand-600">
-          {result.emoji || <TrendingUp className="size-5" />}
+          {result.glyph ? <Glyph name={result.glyph} /> : <TrendingUp className="size-5" />}
         </span>
         <button
           type="button"

@@ -2,6 +2,12 @@
 
 Assessment: 18 October 2026. This is a proposal, not an implemented backend.
 
+The subsequent audit and Phase 1 foundation evidence are recorded in
+[`docs/backend/IMPLEMENTATION_STATUS.md`](docs/backend/IMPLEMENTATION_STATUS.md).
+Use that phase ledger, its repository audit, domain model and security report
+for the current evidence and next implementation gate. The API examples below
+are earlier proposals, not available endpoints.
+
 ## What exists
 
 React Router pages render static JSON through reusable components. `src/engine`

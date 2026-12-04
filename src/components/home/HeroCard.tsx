@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import type { ReactNode } from "react";
 import { ChartNoAxesColumn, Droplets, Users } from "lucide-react";
 import { CountUp } from "@/components/ui/CountUp";
@@ -76,7 +77,7 @@ export function HeroCard({ market }: HeroCardProps) {
 
           <div className="mt-4 flex items-center gap-4">
             <span className="flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-xs font-semibold">
-              🏏 {market.category}
+              <Glyph name="cricket" /> {market.category}
             </span>
             <span className="text-[13px] font-medium text-white/60">
               Closes in {market.closesIn}

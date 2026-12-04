@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import { useNavigate } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { Card } from "@/components/ui/Card";
-import { EmojiTile } from "@/components/ui/EmojiTile";
+import { GlyphTile } from "@/components/ui/GlyphTile";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import type { GraphNode } from "@/types";
 
@@ -18,8 +18,8 @@ function GraphNodeView({ node }: { node: GraphNode }) {
       onClick={() => navigate(`/search?${new URLSearchParams({ q: node.name })}`)}
       className="group flex w-28 shrink-0 cursor-pointer flex-col items-center gap-2 text-center"
     >
-      <EmojiTile
-        emoji={node.emoji}
+      <GlyphTile
+        glyph={node.glyph}
         accent={node.accent}
         size="lg"
         className="ring-4 ring-white shadow-card transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:scale-105"

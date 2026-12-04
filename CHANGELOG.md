@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 - 2026-12-04
+
+- Virtual-points prediction loop on the real API: 1,000-point welcome grant,
+  LMSR_V1 pricing, server quotes, idempotent predictions with slippage
+  protection, positions, activity history and a double-entry points ledger.
+- Reviewer workflow: users propose markets on published events; a different
+  reviewer approves, locks and resolves them with an evidence link. Winners
+  receive one point per share; voided markets refund every participant.
+- Browser sign-in (email and password via Supabase Auth), live balance,
+  portfolio, bookmarks, watchlist, "Propose market", "My markets" and a review
+  queue for moderators. Market pages show live probabilities and a trade panel.
+- Replaced every emoji in the app with a consistent line-icon set.
+- Points have no cash value. There are no deposits, withdrawals or payments.
+
 ## 1.1.2 - 2026-10-18
 
 - Launch a colour wave every three seconds; each sweep lasts four seconds.

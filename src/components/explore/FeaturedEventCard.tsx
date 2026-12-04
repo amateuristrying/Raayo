@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { memo } from "react";
 import { Calendar } from "lucide-react";
 import { cn } from "@/lib/cn";
@@ -35,7 +36,7 @@ export const FeaturedEventCard = memo(function FeaturedEventCard({
         <div className="absolute -top-10 -right-8 size-28 rounded-full bg-white/10" />
         <div className="absolute -bottom-12 -left-8 size-28 rounded-full bg-white/10" />
         <span className="relative text-5xl drop-shadow-sm" aria-hidden>
-          {event.emoji}
+          <Glyph name={event.glyph} />
         </span>
         <span className="absolute top-3 right-3 rounded-lg bg-white/95 px-2 py-1 text-sm font-bold text-slate-900 shadow-float">
           {event.topPrediction.probability}%

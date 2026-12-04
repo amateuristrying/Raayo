@@ -1,3 +1,4 @@
+import { Glyph } from "@/components/ui/Glyph";
 import { type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import type { Accent, EventCategoryFilter, EventStatusFilter } from "@/types";
@@ -116,7 +117,7 @@ export function EventFilters({
                   active={filter.id === activeCategory}
                   onClick={() => onCategory(filter.id)}
                   leading={
-                    filter.emoji && <span aria-hidden>{filter.emoji}</span>
+                    filter.glyph && <span aria-hidden><Glyph name={filter.glyph} /></span>
                   }
                 />
               ))}

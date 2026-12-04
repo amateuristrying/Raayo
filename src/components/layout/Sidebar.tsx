@@ -3,6 +3,7 @@ import {
   Calendar,
   ChartPie,
   CirclePlus,
+  FileText,
   Compass,
   Home,
   LayoutGrid,
@@ -15,6 +16,7 @@ import { openCreateMarket } from "@/engine/ui";
 import { SidebarItem } from "./SidebarItem";
 import { SidebarSection } from "./SidebarSection";
 import { UserCard } from "./UserCard";
+import { demoMode } from "@/lib/catalog";
 
 interface NavEntry {
   icon: LucideIcon;
@@ -29,7 +31,7 @@ interface NavSection {
   items: NavEntry[];
 }
 
-export const navSections: NavSection[] = [
+const demoSections: NavSection[] = [
   {
     title: "Discover",
     items: [
@@ -53,10 +55,21 @@ export const navSections: NavSection[] = [
     items: [{ icon: CirclePlus, label: "Create Market" }],
   },
 ];
+const liveSections: NavSection[] = [
+  demoSections[0]!,
+  demoSections[1]!,
+  {
+    title: "Create",
+    items: [
+      { icon: CirclePlus, label: "Propose market", to: "/create" },
+      { icon: FileText, label: "My markets", to: "/my-markets" },
+    ],
+  },
+];
+export const navSections = demoMode ? demoSections : liveSections;
 
 /** Permanent 224px navigation rail below the navbar. */
 export function Sidebar() {
-
   return (
     <aside className="anim-sidebar sticky top-18 flex h-[calc(100vh-4.5rem)] w-56 shrink-0 flex-col border-r border-slate-200/80 bg-white">
       <div className="no-scrollbar flex-1 overflow-y-auto px-3 pt-5">
@@ -66,15 +79,19 @@ export function Sidebar() {
               <SidebarItem
                 key={item.label}
                 {...item}
-                onClick={item.label === "Create Market" ? openCreateMarket : undefined}
+                onClick={
+                  item.label === "Create Market" ? openCreateMarket : undefined
+                }
               />
             ))}
           </SidebarSection>
         ))}
       </div>
-      <div className="px-3 pb-4">
-        <UserCard user={homeData.user} />
-      </div>
+      {demoMode && (
+        <div className="px-3 pb-4">
+          <UserCard user={homeData.user} />
+        </div>
+      )}
     </aside>
   );
 }

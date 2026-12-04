@@ -2,7 +2,7 @@
   {
     "id": "ind-vs-aus-odi",
     "title": "India vs Australia ODI",
-    "emoji": "🏏",
+    "glyph": "cricket",
     "theme": "cricket",
     "activeMarkets": 6,
     "markets": [
@@ -14,7 +14,7 @@
   {
     "id": "lok-sabha-2024",
     "title": "2024 Lok Sabha Elections",
-    "emoji": "🗳️",
+    "glyph": "election",
     "theme": "elections",
     "activeMarkets": 12,
     "markets": [
@@ -26,7 +26,7 @@
   {
     "id": "bollywood",
     "title": "Bollywood",
-    "emoji": "🎬",
+    "glyph": "film",
     "theme": "bollywood",
     "activeMarkets": 8,
     "markets": [
