@@ -13,6 +13,11 @@ val connection = Properties().apply {
 fun setting(name: String): String =
     (project.findProperty(name) as String?) ?: connection.getProperty(name) ?: ""
 
+// Release signing for the website APK (.github/workflows/android-release.yml) comes from
+// RAAYO_KEYSTORE_PATH, RAAYO_KEYSTORE_PASSWORD, RAAYO_KEY_ALIAS and RAAYO_KEY_PASSWORD.
+// Without them, release builds are signed with the debug key so they still install locally.
+val releaseKeystore = System.getenv("RAAYO_KEYSTORE_PATH")?.let { file(it) }?.takeIf { it.exists() }
+
 android {
     namespace = "com.raayo.app"
     compileSdk {
@@ -25,15 +30,28 @@ android {
         applicationId = "com.raayo.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        // CI passes -PversionCode / -PversionName from the release tag.
+        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 1
+        versionName = (findProperty("versionName") as String?) ?: "1.0.0"
         buildConfigField("String", "API_URL", "\"${setting("raayo.apiUrl")}\"")
         buildConfigField("String", "SUPABASE_URL", "\"${setting("raayo.supabaseUrl")}\"")
         buildConfigField("String", "SUPABASE_KEY", "\"${setting("raayo.supabasePublishableKey")}\"")
     }
 
+    signingConfigs {
+        if (releaseKeystore != null) {
+            create("release") {
+                storeFile = releaseKeystore
+                storePassword = System.getenv("RAAYO_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("RAAYO_KEY_ALIAS")
+                keyPassword = System.getenv("RAAYO_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

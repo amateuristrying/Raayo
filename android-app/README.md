@@ -48,3 +48,22 @@ Requires JDK 17 and the Android SDK.
 ```
 
 Points are virtual and have no cash value; there are no deposits, withdrawals or payments.
+
+## Website download (release builds)
+
+`raayo.pages.dev/downloads` links to the APK from the newest GitHub release. Pushing a tag
+like `android-v1.0.1` runs `.github/workflows/android-release.yml`, which tests, builds,
+signs and publishes it:
+
+```bash
+git tag android-v1.0.1 && git push origin refs/tags/android-v1.0.1
+```
+
+- Signing key: `~/.raayo-signing/raayo-release.jks` (alias `raayo`, passwords in
+  `README-PASSWORDS.txt` next to it), SHA-256
+  `D4:94:08:D8:7D:A7:6F:C4:20:C0:F9:AA:15:B0:F6:7E:8E:B9:CE:9E:AE:FE:E6:08:C7:1B:38:97:37:62:69:B7`.
+  CI reads it from the `RAAYO_KEYSTORE_BASE64`, `RAAYO_KEYSTORE_PASSWORD`, `RAAYO_KEY_ALIAS`
+  and `RAAYO_KEY_PASSWORD` repository secrets. **Back the folder up**: without it, people who
+  installed from the website can't update without uninstalling.
+- These builds have no `raayo.properties`, so they run in preview mode. Pass the live
+  settings as `-P` flags in the workflow once the backend is deployed.
