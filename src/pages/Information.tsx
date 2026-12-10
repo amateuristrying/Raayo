@@ -5,6 +5,10 @@ import { usePageReveal } from "@/hooks/usePageReveal";
 
 const updates = [
   [
+    "Raayo on your phone",
+    "A new Downloads page, one tap from the download icon at the top of the home page. Get the Android app as a direct download, try Raayo on the web, and watch for the iPhone app, coming soon.",
+  ],
+  [
     "Colour from the first moment",
     "The landing page is dark-only, with no theme toggle. The blue and white sphere wave begins immediately. Each sweep lasts four seconds, with a new wave every three seconds and a gentle one-second overlap.",
   ],
@@ -53,7 +57,7 @@ export function InformationPage({ kind }: { kind: "changelog" | "learn" }) {
           }
           subtitle={
             kind === "changelog"
-              ? "Version 1.1.2 · 18 October 2026"
+              ? "Version 1.1.3 · 10 December 2026"
               : "How to explore Raayo and make your first forecast."
           }
           metrics={[]}

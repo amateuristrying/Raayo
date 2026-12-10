@@ -146,3 +146,22 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Downloads page: content rises in, staggered by --dl-i. */
+@keyframes dl-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+}
+
+.dl-rise {
+  animation: dl-rise 0.9s cubic-bezier(0.16, 0.84, 0.28, 1) both;
+  animation-delay: calc(var(--dl-i, 0) * 90ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dl-rise {
+    animation: none;
+  }
+}

@@ -5,7 +5,7 @@
 @media (max-width: 700px) {
   .top-bar { padding: 18px 20px !important; }
   .nav { gap: 12px !important; }
-  .nav li:not(.nav-cta) { display: none; }
+  .nav li:not(.nav-cta):not(.nav-download) { display: none; }
   .nav li.nav-cta { padding: 10px 12px !important; letter-spacing: 1px !important; }
   .logo { font-size: 16px !important; letter-spacing: 3px !important; }
   .brand-lockup { gap: 4px; }

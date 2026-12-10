@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.3 - 2026-12-10
+
+- Add a download icon to the landing page navigation, visible on desktop and phones.
+- Add a `/downloads` page (and `/download` redirect) with three options: the Android
+  app as a direct APK download from the latest GitHub release, the iPhone app marked
+  coming soon, and Raayo on the web.
+- The Android download link (`src/lib/downloads.ts`) follows the newest `android-v*`
+  release automatically.
+
 ## 1.1.2 - 2026-10-18
 
 - Launch a colour wave every three seconds; each sweep lasts four seconds.

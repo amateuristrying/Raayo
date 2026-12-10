@@ -10,11 +10,14 @@ import { PortfolioPage } from "@/pages/Portfolio";
 import { SearchPage } from "@/pages/Search";
 import { WatchlistPage } from "@/pages/Watchlist";
 import { InformationPage } from "@/pages/Information";
+import { DownloadsPage } from "@/pages/Downloads";
 
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+      <Route path="downloads" element={<DownloadsPage />} />
+      <Route path="download" element={<Navigate to="/downloads" replace />} />
       <Route element={<AppLayout />}>
         <Route path="dashboard" element={<HomePage />} />
         <Route path="app" element={<Navigate to="/dashboard" replace />} />
